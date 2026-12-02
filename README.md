@@ -155,3 +155,10 @@
 ---
 
 > **免责声明**：本手册仅为企业行政、研发团队与高校师生整理的一般性流程参考，不构成正式税务或法律意见。具体报销入账科目、企业所得税税前扣除及增值税进项税额抵扣，请以贵单位财务制度及主管税务机关要求为准。
+
+---
+
+## 关联开源模板库与港澳台矩阵
+
+- **开源 OA 报销附言 / 会计分录 / 三方比价模板库 + Python 税负试算脚本**：[siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)（[网页版](https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/)）
+- **2026 港澳台繁體 + 香港英文 ChatGPT & Gemini 訂閱手冊**：[siuserxiaowei/hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)（[網頁版](https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/)）
