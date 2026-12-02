@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+{% assign page_lang = "zh-CN" %}
+{% if page.name contains "README_EN" %}
+  {% assign page_lang = "en" %}
+{% elsif page.name contains "README_ZH-TW" %}
+  {% assign page_lang = "zh-Hant" %}
+{% endif %}
+<html lang="{{ page_lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != "" and page.title != "README" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | escape }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PayForGPT Open-Source B2B Compliance Docs">
+  <meta property="og:title" content="{% if page.title and page.title != '' and page.title != 'README' %}{{ page.title }} · {% endif %}{{ site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_html | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }}">
+  <meta name="twitter:description" content="{{ site.description | escape }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
+
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "2026 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票自查手册",
+        "description": "{{ site.description | escape }}",
+        "inLanguage": "{{ page_lang }}",
+        "dateModified": "2026-12-02",
+        "image": "{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png",
+        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "author": {
+          "@type": "Organization",
+          "name": "PayForGPT Open-Source Compliance Contributors",
+          "url": "https://payforgpt.com/chatgpt-invoice-reimbursement"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PayForGPT",
+          "url": "https://payforgpt.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "人民币数电发票金额与 ChatGPT 账号内美元 Invoice 不一致能报销吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。两者属于两笔不同交易，报销时仅提交中国大陆人民币闭环材料：国内数电发票、同金额支付宝或对公银行转账凭证、订单确认单或采购合同、以及账号 My Plan 生效状态截图。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "国内采购 ChatGPT 应该选数电普票还是 6% 增值税专用发票？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "小规模纳税人、工作室及高校课题组零星报销可选数电普票；一般纳税人企业批量采购建议选择 6% 增值税专用发票以合法抵扣进项税，ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 增值税专用发票。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "开具发票时能否改开办公用品品名？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "严禁改开办公用品。开票类目必须与真实采购的技术服务一致，如技术服务费、算力服务、云计算服务、软件开发服务或数据处理服务。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-badge">GUIDE 2026</span>
+        <span class="brand-title">ChatGPT 国内开票与报销自查手册</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <div class="lang-switch">
+          <a href="{{ '/' | relative_url }}" class="{% if page_lang == 'zh-CN' %}active{% endif %}">简中</a>
+          <a href="{{ '/README_ZH-TW.html' | relative_url }}" class="{% if page_lang == 'zh-Hant' %}active{% endif %}">繁體</a>
+          <a href="{{ '/README_EN.html' | relative_url }}" class="{% if page_lang == 'en' %}active{% endif %}">EN</a>
+        </div>
+        <a class="nav-link" href="https://payforgpt.com/qiye-caigou#procurement-calculator" target="_blank" rel="noopener">6% 专票试算</a>
+        <a class="nav-link" href="https://payforgpt.com/tools/procurement-bid-acceptance-generator" target="_blank" rel="noopener">比价验收工具</a>
+        <a class="nav-cta" href="https://payforgpt.com/qiye-caigou" target="_blank" rel="noopener">企业对公采购 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <article class="doc-card markdown-body">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide" target="_blank" rel="noopener">GitHub 仓库</a>
+        <span>·</span>
+        <a href="https://siuserxiaowei.github.io/chatgpt-china-enterprise-reimbursement-kit/" target="_blank" rel="noopener">OA 模板与税负 CLI</a>
+        <span>·</span>
+        <a href="https://siuserxiaowei.github.io/hk-macau-chatgpt-guide-2026/" target="_blank" rel="noopener">港澳台實戰手冊</a>
+        <span>·</span>
+        <a href="https://payforgpt.com/chatgpt-invoice-reimbursement" target="_blank" rel="noopener">PayForGPT 开票指南</a>
+      </div>
+      <p class="footer-note">
+        开源协议：MIT License · 独立第三方财税实务手册（非 OpenAI / Google / Anthropic 官方），内容仅供企业与高校内部流程参考，不构成正式税务或法律意见。
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

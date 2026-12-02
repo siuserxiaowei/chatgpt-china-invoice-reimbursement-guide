@@ -1,0 +1,93 @@
+name: Weekly Health & Freshness Verify
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Every Monday at 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify local assets & PayForGPT core URLs
+        run: |
+          set -euo pipefail
+          TIMESTAMP_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
+
+          REQUIRED_FILES=(
+            "README.md"
+            "README_EN.md"
+            "README_ZH-TW.md"
+            "assets/01-zhihu-reimburse-3flow-flowchart.png"
+            "assets/02-zhihu-vat-normal-vs-special-matrix.png"
+            "assets/03-b2b-december-closing-timeline.png"
+            "templates/reimbursement-checklist.md"
+            "templates/university-grant-application.md"
+          )
+
+          FILES_STATUS="PASS"
+          for f in "${REQUIRED_FILES[@]}"; do
+            if [ ! -f "$f" ]; then
+              FILES_STATUS="FAIL"
+            fi
+          done
+
+          URLS=(
+            "https://payforgpt.com/qiye-caigou"
+            "https://payforgpt.com/chatgpt-invoice-reimbursement"
+            "https://payforgpt.com/invoices"
+            "https://payforgpt.com/tools/cross-border-tax-compare"
+            "https://payforgpt.com/tools/procurement-bid-acceptance-generator"
+            "https://payforgpt.com/tools/invoice-reimbursement-check"
+            "https://payforgpt.com/tools/procurement-docs-generator"
+            "https://payforgpt.com/price"
+            "https://payforgpt.com/gemini-pro"
+          )
+
+          {
+            echo "# Repository Health & Link Verification"
+            echo ""
+            echo "Last verified (UTC): \`${TIMESTAMP_UTC}\`"
+            echo ""
+            echo "## Repository Integrity Check"
+            echo ""
+            echo "| Check | Details | Status |"
+            echo "| :--- | :--- | :---: |"
+            echo "| Multilingual READMEs, Diagrams & Templates | ${#REQUIRED_FILES[@]} required core files present | ${FILES_STATUS} |"
+            echo ""
+            echo "## Core PayForGPT Tools & Procurement URL Reachability"
+            echo ""
+            echo "| Endpoint | HTTP Status | Result |"
+            echo "| :--- | :---: | :---: |"
+            for url in "${URLS[@]}"; do
+              code=$(curl -sS -o /dev/null -w "%{http_code}" -L --max-time 15 "$url" || echo "000")
+              result="OK"
+              if [ "$code" != "200" ]; then
+                result="WARN"
+              fi
+              echo "| ${url} | \`${code}\` | ${result} |"
+            done
+          } > HEALTH.md
+
+          if [ "$FILES_STATUS" != "PASS" ]; then
+            echo "Required repository files missing!"
+            exit 1
+          fi
+
+      - name: Commit updated HEALTH.md if changed
+        run: |
+          if [ -n "$(git status --porcelain HEALTH.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add HEALTH.md
+            git commit -m "chore(health): weekly verify core links and assets [skip ci]"
+            git push
+          else
+            echo "No changes to HEALTH.md"
+          fi

@@ -1,0 +1,35 @@
+title: "2026 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票自查手册"
+description: "2026 国内企业财务、研发团队与高校科研课题组采购 ChatGPT / Codex / Gemini 的数电普票与 6% 增值税专用发票开票、三流合一核验与 OA 报销全量指南。"
+url: "https://siuserxiaowei.github.io"
+baseurl: "/chatgpt-china-invoice-reimbursement-guide"
+lang: "zh-CN"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-sitemap
+
+readme_index:
+  enabled: true
+  remove_originals: false
+  with_frontmatter: false
+
+relative_links:
+  enabled: true
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+exclude:
+  - LICENSE
+  - .github
