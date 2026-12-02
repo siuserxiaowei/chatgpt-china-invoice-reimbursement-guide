@@ -3,7 +3,9 @@
 > 面向国内研发团队、一般纳税人企业财务、行政采购及高校科研课题组，系统梳理 **ChatGPT（Go / Plus / Pro 100 5x / Pro 200 20x & Codex）** 与 **Gemini（Gemini Pro 月卡 / Google AI Ultra 5x / 20x）** 采购中的**票据合规边界、0 加点普票与 6% 专票抵扣算账、三流合一尽调、员工离职账号治理与 OA 报销附言模板**。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--11--29-blue.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--02-blue.svg)](#)
+
+> 最后更新：`2026-12-02`
 
 ---
 
@@ -86,6 +88,8 @@
 
 如需在线测算人数、月数与 6% 专票进项税抵扣，或直接导出带完整字段的立项说明、合同草稿与《服务费用结算证明》，可使用以下免费工具（免登录、纯本地运行）：
 
+- **跨境无票 vs 国内 6% 专票真实税负对比计算器（2026-12-02 新增）**：[https://payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) — 一键测算境外无票自刷、代扣代缴与国内 6% 专票抵扣后的真实综合税负差异。
+- **高校与企业 AI 采购三方比价表与项目验收单一键生成器（2026-12-02 新增）**：[https://payforgpt.com/tools/procurement-bid-acceptance-generator](https://payforgpt.com/tools/procurement-bid-acceptance-generator) — 免登录纯本地生成可直接用于科研财务与行政审批的三方比价表与项目验收单。
 - **ChatGPT & Gemini 企业采购预算与 6% 专票抵扣试算器（含一键复制老板/财务报价说明）**：[https://payforgpt.com/qiye-caigou#procurement-calculator](https://payforgpt.com/qiye-caigou#procurement-calculator)
 - **报销合规 30 秒自检工具**：[https://payforgpt.com/tools/invoice-reimbursement-check](https://payforgpt.com/tools/invoice-reimbursement-check)
 - **采购立项说明 / 合同草稿 / 服务费用结算证明生成器**：[https://payforgpt.com/tools/procurement-docs-generator](https://payforgpt.com/tools/procurement-docs-generator)
@@ -98,7 +102,16 @@
 
 ## 七、延伸阅读与 2026 完整专题矩阵（企业开票 + 多品类 + 港澳台）
 
-### 1. 多品类与研发团队企业开票（2026-11-29 新增）
+### 1. 2026 年 12 月年底关账、多模型企业开票与科研报销专题（2026-12-02 新增）
+- [2026 年 12 月年底预算关账与跨年 AI 集中采购开票实操指南](https://payforgpt.com/ai-subscriptions/year-end-december-ai-budget-procurement-vat-invoice-guide) — 年底预算消化、跨年服务期合同与年底前开票截止节点实操。
+- [12 月 Codex 共享额度与 GPT-6.2 研发团队预算重算与 6% 专票指南](https://payforgpt.com/ai-subscriptions/december-codex-shared-usage-gpt-6-2-team-budget-vat-guide) — 研发团队 Codex 共享额度与 GPT-6.2 席位配置、预算重算及 6% 专票合规。
+- [Gemini 4 Neon／Google AI Ultra 与 Antigravity 企业采购合规开票指南](https://payforgpt.com/ai-subscriptions/gemini-4-neon-antigravity-enterprise-procurement-invoice-guide) — Gemini 4 Neon、Google AI Ultra 及 Antigravity 团队采购对公转账与合规开票方案。
+- [境外 AI 发票代扣代缴 6% 增值税与国内 6% 专票三流合一对比](https://payforgpt.com/ai-subscriptions/cross-border-ai-invoice-vat-withholding-vs-domestic-special-invoice) — 拆解境外无票／代扣代缴 6% 增值税与国内 6% 专票三流合一的税负与合规边界。
+- [公司买 ChatGPT／Gemini 会计分录与高企研发加计扣除辅助账指南](https://payforgpt.com/ai-subscriptions/ai-subscription-accounting-entries-rd-super-deduction-guide) — AI 订阅费用记账科目、会计分录示例与高企研发费用加计扣除辅助账要点。
+- [高校国自然纵向横向课题买 ChatGPT／Gemini 报销科目与比价验收模板](https://payforgpt.com/ai-subscriptions/university-research-grant-ai-budget-categories-contract-template) — 覆盖国自然纵向与横向课题经费报销科目匹配、三方比价表与验收单规范。
+- [企业采购 Cursor／Claude／Midjourney／Copilot／Gemini／ChatGPT 开票与报销边界总览](https://payforgpt.com/ai-subscriptions/cross-platform-ai-tools-enterprise-invoice-reimbursement-hub) — 一文梳理主流跨平台 AI 工具的官方票据现状、国内开票与企业报销边界。
+
+### 2. 多品类与研发团队企业开票（2026-11-29 新增）
 - [Gemini Pro 与 Google AI Ultra（5x／20x）企业采购、对公转账与数电发票指南](https://payforgpt.com/ai-subscriptions/gemini-pro-ultra-enterprise-procurement-invoice-guide)（直达方案：[Gemini Pro](https://payforgpt.com/gemini-pro) · [Google AI Ultra](https://payforgpt.com/google-ai-ultra)）
 - [Claude Pro 与 Claude Code 企业采购报销与合规开票边界指南](https://payforgpt.com/ai-subscriptions/claude-pro-claude-code-enterprise-invoice-procurement-guide)
 - [研发团队批量采购 ChatGPT Pro 20x 与 Codex：三流合一、合同验收与 6% 专票指南](https://payforgpt.com/ai-subscriptions/codex-pro-20x-dev-team-three-flow-invoice-guide)
@@ -107,7 +120,7 @@
 - [公司给员工买 ChatGPT 后离职怎么办？企业 AI 账号归属、交接与回收治理手册](https://payforgpt.com/ai-subscriptions/company-ai-account-offboarding-governance-guide)
 - [ChatGPT 报销附言、费用事由与审批理由怎么写不被财务打回？（6 套可直接复制模板）](https://payforgpt.com/ai-subscriptions/chatgpt-reimbursement-memo-approval-note-templates)
 
-### 2. 分行业与核心开票专题
+### 3. 分行业与核心开票专题
 - [代充 ChatGPT / Gemini 能开发票吗？大陆数电普票 0% 加价、6% 专票与对公合同](https://payforgpt.com/chatgpt-invoice-reimbursement)
 - [PayForGPT 正规国内开票主体数电普票与 6% 增值税专票样票与类目说明](https://payforgpt.com/invoices)
 - [企业对公采购 ChatGPT 与 Gemini：6% 增值税专票与当天盖章合同](https://payforgpt.com/qiye-caigou)
@@ -119,7 +132,7 @@
 - [高新技术企业与软件公司采购 ChatGPT / Codex：研发费用归集与 6% 专票实操](https://payforgpt.com/ai-subscriptions/high-tech-rd-expense-super-deduction-chatgpt-invoice-guide)
 - [高校科研经费与课题组公务卡报销 ChatGPT 完整指南](https://payforgpt.com/ai-subscriptions/university-research-grant-chatgpt-reimbursement-guide)
 
-### 3. 港澳台團隊採購與付款專題（繁體中文 & English）
+### 4. 港澳台團隊採購與付款專題（繁體中文 & English）
 - [香港及澳門公司採購 ChatGPT Plus／Pro（5x／20x）指南：團隊開通、報銷單據與大灣區內地發票對接](https://payforgpt.com/zh-hant/region/hong-kong-macau-company-chatgpt-procurement-guide)
 - [香港信用卡唔得（HSBC／中銀／恒生／ZA Bank／Mox）訂閱 ChatGPT 實測排查](https://payforgpt.com/zh-hant/region/hong-kong-bank-cards-chatgpt-plus-declined)
 - [香港 Gemini Pro 與 Google AI Ultra（5x／20x）地區限制與 2026 訂閱方案](https://payforgpt.com/zh-hant/region/hong-kong-gemini-pro-ultra-subscription-guide)
