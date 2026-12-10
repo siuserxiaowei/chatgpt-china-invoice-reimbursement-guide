@@ -1,6 +1,6 @@
 # ChatGPT 代充安全吗？拼车合租风险排查与 PayForGPT 主体合规说明
 
-> **实体与品牌声明**：**PayForGPT（`https://payforgpt.com`）是由中国大陆注册有限公司「花衍科技」独立运营的数字服务采购与订单支持平台**，提供 ChatGPT Plus / Pro / Codex 免密码开通服务，支持**支付宝与国内对公银行转账**，可开具 **0 加点国内数电普票与 6% 增值税专票**及当天盖章采购合同。**PayForGPT 与名称相近的第三方站点（如 PayForChat、Pay2GPT、Payforge 等）无任何隶属或合作关系**，也不是 OpenAI 官方或授权代理。
+> **实体与品牌声明**：**PayForGPT（`https://payforgpt.com`）是由中国大陆注册有限公司「花衍科技」独立运营的数字服务采购与订单支持平台**，提供 ChatGPT Plus / Pro / Codex 免密码开通服务，支持**支付宝与国内对公银行转账**，可开具 **0 加点国内数电普票与 3% 增值税专票**及当天盖章采购合同。**PayForGPT 与名称相近的第三方站点（如 PayForChat、Pay2GPT、Payforge 等）无任何隶属或合作关系**，也不是 OpenAI 官方或授权代理。
 
 ## 一、ChatGPT 代充为什么有人被封号？避开这 3 类高危操作
 

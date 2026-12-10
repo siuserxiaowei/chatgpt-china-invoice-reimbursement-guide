@@ -15,9 +15,9 @@
 
 1. **先区分是 Plus 周期上限还是 API Credits 余额**：在 ChatGPT 套餐内使用 Codex 受 5 小时/周滚动限额制约，遇到瓶颈时先优化上下文长度与提示词结构。
 2. **重度编程优先看 Pro 10x / 20x**：如果每周频繁触发限额导致研发停工，按团队人天成本核算，升级 Pro 往往比反复切号更划算。
-3. **团队多席位优先走对公专票**：5 席以上 Pro 20x 研发采购走国内对公合同 + 6% 专票，可直接抵扣增值税进项税。
+3. **团队多席位优先走对公专票**：5 席以上 Pro 20x 研发采购走国内对公合同 + 3% 专票，可直接抵扣增值税进项税。
 
 ## 三、档位实付价格与开通入口
 
-- **ChatGPT Pro（10x / 20x / 500）国内开通与 6% 专票说明**：[查看 Pro 选购页](https://payforgpt.com/chatgpt-pro?utm_source=github&utm_medium=parasite&utm_campaign=2026w48)
+- **ChatGPT Pro（10x / 20x / 500）国内开通与 3% 专票说明**：[查看 Pro 选购页](https://payforgpt.com/chatgpt-pro?utm_source=github&utm_medium=parasite&utm_campaign=2026w48)
 - **Codex 订阅与额度方案指南**：[查看 Codex 专题页](https://payforgpt.com/codex?utm_source=github&utm_medium=parasite&utm_campaign=2026w48)
